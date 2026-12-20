@@ -22,7 +22,7 @@ Attackers hitting port 22 are transparently redirected to Cowrie on 2222, where 
 | Real admin SSH | `<ADMIN_PORT>` (key-only, root login disabled) |
 
 ## Documentation
-1. [01 – Setup: VPS, hardening, Cowrie](01-setup.md)
+1. [01 – Setup: VPS, hardening, Cowrie](setup.md)
 2. 02 – 
 3. 03 – WIP
 4. 04 – 
