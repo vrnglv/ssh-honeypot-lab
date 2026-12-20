@@ -5,9 +5,9 @@ A Cowrie SSH honeypot on a public VPS, capturing real-world attack traffic for a
 **Status: deployed and collecting (Dec 2026). Analysis phase pending.**
 
 ## What this shows
-- Deploying and hardening a public-facing Linux server
-- Running a medium-interaction SSH honeypot (Cowrie) safely
-- (Planned) Parsing the logs with my own Python tool and analysing attacker behaviour
+- Deploying a public-facing Linux server
+- Running a SSH honeypot (Cowrie) safely
+- (Planned) Parsing the logs with a Python tool and analysing attacker behaviour
 
 ## Design
 
